@@ -36,8 +36,7 @@ WHERE login_time > '18:00:00'
 **Explanation:**
 Filters all failed (`success = 0`) login attempts made after **6:00 PM** to identify potential brute-force or unauthorized activity.
 
-**Screenshot:**
-![After Hours Failed Logins](screenshots/after_hours_failed_logins.png)
+
 
 ---
 
@@ -55,8 +54,7 @@ WHERE login_date = '2022-05-09'
 **Explanation:**
 Displays all login attempts made on **May 9, 2022**, or **May 8, 2022**, to investigate a specific suspicious incident.
 
-**Screenshot:**
-![Login Attempts on Dates](screenshots/login_attempts_dates.png)
+
 
 ---
 
@@ -73,8 +71,7 @@ WHERE country NOT LIKE 'MEX%';
 **Explanation:**
 Excludes login attempts from **MEX** or **MEXICO** to focus investigation on attempts originating outside Mexico.
 
-**Screenshot:**
-![Outside Mexico Logins](screenshots/outside_mexico_logins.png)
+
 
 ---
 
@@ -92,8 +89,7 @@ WHERE department LIKE '%Marketing%'
 **Explanation:**
 Finds employees in the Marketing department located in any East building office for targeted system updates.
 
-**Screenshot:**
-![Marketing East Employees](screenshots/marketing_east_employees.png)
+
 
 ---
 
@@ -111,8 +107,7 @@ WHERE department LIKE '%Finance%'
 **Explanation:**
 Retrieves employees in either Finance or Sales departments for bulk updates.
 
-**Screenshot:**
-![Finance or Sales Employees](screenshots/finance_sales_employees.png)
+
 
 ---
 
@@ -129,8 +124,7 @@ WHERE department NOT LIKE '%Information Technology%';
 **Explanation:**
 Lists all employees **except** those in Information Technology, as IT machines have already been updated.
 
-**Screenshot:**
-![Non-IT Employees](screenshots/non_it_employees.png)
+
 
 ---
 
@@ -154,8 +148,6 @@ These techniques are essential in **cybersecurity incident response** and **data
 * Data Analysis for Security Operations
 
 ```
-
----
 
 ```
 
